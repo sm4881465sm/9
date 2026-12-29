@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</title>
+<title>متجر المدينة عالمك مغامرتك ألعابك</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,12 +13,12 @@ var fwVersion = isPS4 ? match[1] : "Unknown";
 var fwNum = parseFloat(fwVersion);
 
 function onScriptError() {
-    msgs.innerHTML = "Content not Found! - Clear Browser Data and Re-Install Cache ...";
+    msgs.innerHTML = "المحتوى غير موجود! - امسح بيانات المتصفح وأعد تثبيت الكاش ...";
 }
 
 if (!isPS4) {
     document.addEventListener("DOMContentLoaded", () => {
-        msgs.innerHTML = "Only for PS4 with Firmware 5.05 and 7.00 to 14.02";
+        msgs.innerHTML = "مخصص فقط لجهاز PS4 بنظام 5.05 ومن 7.00 إلى 14.02";
     });
 } else {
     if (window.applicationCache.status == '0') {
@@ -30,7 +30,7 @@ if (!isPS4) {
             window.location.replace("cachewobkot.html");
         } else {
             document.addEventListener("DOMContentLoaded", () => {
-                msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
+                msgs.innerHTML = 'إصدار النظام غير مدعوم: <span style="color: red;">' + fwVersion + '</span>';
             });
         }
     } else {
@@ -61,11 +61,10 @@ if (!isPS4) {
     }
 }
 </script>
-<h1>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</h1>
+<h1>متجر المدينة عالمك مغامرتك ألعابك</h1>
 <hr>
 <br>
-<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b19.3... Please Wait</h1>
-<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">جاري تحميل GoldHEN v2.4b19.3... يرجى الانتظار</h1>
 <script>
 </script>
 </body>
